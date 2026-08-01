@@ -1,0 +1,1 @@
+-- PostgreSQL DDL for Supabase

@@ -1,0 +1,1 @@
+# macOS MacBook setup script
